@@ -1,6 +1,6 @@
 **Twitters:**
 
-Search for what otheers follow.
+Search for what others follow.
 
 1. People (both collegues, related work teams) and hubs (professors, `@matthew_d_green`, `@hashbreaker`, `@briankrebs`, `@schneierblog`, `@daniel_bilar`, `@rasbt` (ML), `@Snowden` (general))
 2. Companies (`@msftsecurity`, `@ESETResearch`, 
