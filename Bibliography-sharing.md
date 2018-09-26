@@ -1,4 +1,4 @@
-# Bibliography sharing (to try)
+_To try_
 
 Trying to share bibliography information using Zotero: https://www.zotero.org/
 
