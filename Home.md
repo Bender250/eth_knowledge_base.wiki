@@ -13,5 +13,8 @@ I do not see a reason why to keep the repository private, so use as you wish.
 
 # ETH resources
 
+* [Starting PhD at ETH](Starting-PhD-at-ETH)
+* [Computer setup](Computer-setup)
+
 
 # My personal research notes
