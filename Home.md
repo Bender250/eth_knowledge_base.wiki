@@ -7,6 +7,7 @@ I do not see a reason why to keep the repository private, so use as you wish.
 # General research topics
 
 * [Security conferences and journals](Security-conferences-and-journals)
+* [Security feeds and resources](Security-feeds-and-resources)
 
 
 # ETH resources
