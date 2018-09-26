@@ -15,6 +15,7 @@ I do not see a reason why to keep the repository private, so use as you wish.
 
 * [Starting PhD at ETH](Starting-PhD-at-ETH)
 * [Computer setup](Computer-setup)
+* [Responsibilities](Responsibilities)
 
 
 # My personal research notes
