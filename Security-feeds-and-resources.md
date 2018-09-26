@@ -1,6 +1,3 @@
-# Security feeds and resources
-
-
 **Twitters:**
 
 Search for what otheers follow.
