@@ -8,6 +8,7 @@ I do not see a reason why to keep the repository private, so use as you wish.
 
 * [Security conferences and journals](Security-conferences-and-journals)
 * [Security feeds and resources](Security-feeds-and-resources)
+* [Bibliography sharing](Bibliography-sharing)
 
 
 # ETH resources
