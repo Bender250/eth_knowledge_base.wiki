@@ -1,5 +1,3 @@
-# Security conferences and journals
-
 *Initial version copied from https://crocs.fi.muni.cz knowledge base.*
 
 Useful conference information with approximate deadlines and other useful resources online.
